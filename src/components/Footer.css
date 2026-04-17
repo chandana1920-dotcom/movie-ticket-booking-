@@ -1,0 +1,38 @@
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 28px;
+  margin-top: 32px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  color: #f7f9ff;
+}
+
+.site-footer p {
+  margin: 0;
+  color: rgba(247, 249, 255, 0.8);
+  line-height: 1.6;
+}
+
+.site-footer a {
+  color: #ffd56b;
+  text-decoration: none;
+}
+
+.footer-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: rgba(247, 249, 255, 0.9);
+}
+
+.footer-links a:hover {
+  color: #ffd56b;
+}
